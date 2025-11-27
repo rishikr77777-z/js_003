@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <p id="para"></p>
+    <script>
+        let x = [1, 2, 3, 4, 5];        
+        let sum = 0;
+        
+        let i = 0; 
+        while(i < x.length) {        
+            sum += x[i];  
+            i++;          
+        }
+
+        let output = document.getElementById("para");
+        output.innerText = `Sum of elements in Array [${x}] is ${sum}`;
+    </script>
+</body>
+</html>
